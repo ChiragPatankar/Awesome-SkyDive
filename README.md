@@ -1,5 +1,7 @@
 # Awesome SkyDive [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+**English** | [简体中文](./README_CN.md)
+
 > A curated list of **OpenAI Skydive** resources, open-source alternatives, real-time voice + video-streaming computer-use agents, architectures, benchmarks, and tutorials.
 >
 > **中文导览**：精选整理 **OpenAI Skydive** 及 2026 年底爆发的实时语音 + 视频流桌面操控（Streaming Computer Use）开源平替、双脑架构、本地极速引擎与安全实战资源。
@@ -97,10 +99,20 @@ Modern open-source Skydive implementations converge on five engineering pillars:
 - **[OpenAI Skydive 首批体验与原理解析](https://www.blueleap.pro/news/openai-skydive)** — First-hand walkthrough of OpenAI Skydive's live video-streaming computer-use paradigm.
 - **[Decision 决策大模型生态位全景综述](https://www.blueleap.pro/news/decision-models-2026)** — Why fast System One decision models power the new generation of real-time desktop agents.
 
+
+---
+
+## Related Awesome Lists
+
+- [Awesome-Decision-Models](https://github.com/sleep2agi/Awesome-Decision-Models) — System One / Decision Models, single-pass calibrated APIs, open-weight routers & tabular predictors.
+- [Awesome-Voice-AI](https://github.com/sleep2agi/Awesome-Voice-AI) — Ultra-low-latency TTS, voice cloning, real-time voice agents, streaming ASR & omni audio models.
+- [Awesome-Computer-Use](https://github.com/sleep2agi/Awesome-Computer-Use) — Desktop & mobile CUAs, GUI grounding models, OS harnesses, sandboxes & OSWorld benchmarks.
+- [Awesome-Browser-Use](https://github.com/sleep2agi/Awesome-Browser-Use) — Browser-Use agents, MCP/CLI browser drivers, headless/stealth infra & web extraction engines.
+
 ---
 
 ## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-To the extent possible under law, `s2agi` has waived all copyright and related or neighboring rights to this work.
+To the extent possible under law, **Sleep2AGI** has waived all copyright and related or neighboring rights to this work.
